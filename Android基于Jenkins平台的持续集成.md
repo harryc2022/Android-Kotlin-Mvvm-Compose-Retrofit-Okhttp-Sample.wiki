@@ -6,13 +6,15 @@ Java SDK、环境变量，Android 相应版本SDK、ANDROID_SDK_ROOT环境变量
 
 ###### 1、创建项目
 
-![c21ae7211d3ccf4c436de753f875097c.png](file:///Users/hali/.config/joplin-desktop/resources/650047b4d5c34cae8a1dfc256cbad920.png)
+![image](https://user-images.githubusercontent.com/104723330/173572163-5213e19a-477e-4eb9-889f-b2e9f3712655.png)
+
 
 ###### 2、配置参数
 
 脚本依赖参数：PRODUCT_NAME（项目名称）、CODE_NAME（代码Git名称）、API_ENV（环境）、BUILD_TYPE（类型）
 
-![9fe6f5d7789fd83fee9663ab0ad1cf93.png](file:///Users/hali/.config/joplin-desktop/resources/c741aeabf6a842c5b64a5789afa5ebaa.png)![9d6b8b24a56716ad826261e94d089f23.png](file:///Users/hali/.config/joplin-desktop/resources/2e095cd275cf4a54a3a2f8b7c598d03e.png)
+![image](https://user-images.githubusercontent.com/104723330/173572264-e4eb685b-b823-4e8e-90da-d74d310a1ea4.png)
+![image](https://user-images.githubusercontent.com/104723330/173572299-58345490-3c36-4143-9744-d97ccc97b587.png)
 
 3、pipeline脚本
 
@@ -119,11 +121,12 @@ def getTime() {
 
 - 配置到jenkins
 
-![c226281ce99265ec5f756cd6ffc180ee.png](file:///Users/hali/.config/joplin-desktop/resources/ffca0a2fe4034dff9cc0408bfedf9ca6.png)
+![image](https://user-images.githubusercontent.com/104723330/173572356-cad0f32e-4dee-4d83-bcb3-6b528c71c11c.png)
 
 - 配置到Git
 
-![dbe34d77837f93698d62a99f1554a7bb.png](file:///Users/hali/.config/joplin-desktop/resources/ff92fc18af8141dbbc51db2a5a693671.png)
+![image](https://user-images.githubusercontent.com/104723330/173572389-83aaa125-177a-4c14-b623-a3836363e0e1.png)
+
 
 ##### android项目配置
 
